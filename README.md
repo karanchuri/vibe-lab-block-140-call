@@ -2,6 +2,8 @@
 
 Android app that blocks incoming calls matching regex rules. The default rule blocks Indian **140-series** numbers, which are commonly used by telemarketers.
 
+![App Screenshot](./demo.png)
+
 **Download the APK:** [v1 APK release](https://github.com/karanchuri/vibe-lab-block-140-call/releases/tag/build)
 
 > **The author takes no responsibility for this app.** Use it entirely at your own risk. Read the [Disclaimer](#disclaimer) before installing.
